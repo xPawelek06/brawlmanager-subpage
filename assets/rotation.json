@@ -1,11 +1,11 @@
 {
-  "aktualizowano": "2026-12-04T06:17:46Z",
+  "aktualizowano": "2026-12-04T08:17:58Z",
   "sloty": [
     {
       "tryb": "brawlBall",
-      "mapa_poprzednia": "Pinball Dreams",
-      "mapa_aktualna": "Pinhole Punt",
-      "koniec_aktualnego_slotu": "2026-12-04T08:00:00Z"
+      "mapa_poprzednia": "Pinhole Punt",
+      "mapa_aktualna": "Bustling Business",
+      "koniec_aktualnego_slotu": "2026-12-05T08:00:00Z"
     },
     {
       "tryb": "soloShowdown",
@@ -39,9 +39,9 @@
     },
     {
       "tryb": "superHockey",
-      "mapa_poprzednia": "Afterparty",
-      "mapa_aktualna": "Born Slippy",
-      "koniec_aktualnego_slotu": "2026-12-04T08:00:00Z"
+      "mapa_poprzednia": "Born Slippy",
+      "mapa_aktualna": "Super Rink",
+      "koniec_aktualnego_slotu": "2026-12-05T08:00:00Z"
     },
     {
       "tryb": "bounty",
@@ -80,10 +80,10 @@
       "koniec_aktualnego_slotu": "2026-12-05T04:00:00Z"
     },
     {
-      "tryb": "hotZone",
-      "mapa_poprzednia": "Open Business",
-      "mapa_aktualna": "Dueling Beetles",
-      "koniec_aktualnego_slotu": "2026-12-04T08:00:00Z"
+      "tryb": "soloShowdown",
+      "mapa_poprzednia": "Dueling Beetles",
+      "mapa_aktualna": "Flying Fantasies",
+      "koniec_aktualnego_slotu": "2026-12-04T10:00:00Z"
     }
   ]
 }
