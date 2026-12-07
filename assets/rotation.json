@@ -1,11 +1,11 @@
 {
-  "aktualizowano": "2026-12-07T06:17:47Z",
+  "aktualizowano": "2026-12-07T08:17:50Z",
   "sloty": [
     {
       "tryb": "brawlBall",
-      "mapa_poprzednia": "In Demand",
-      "mapa_aktualna": "Passing Through",
-      "koniec_aktualnego_slotu": "2026-12-07T08:00:00Z"
+      "mapa_poprzednia": "Passing Through",
+      "mapa_aktualna": "Match 1123581321",
+      "koniec_aktualnego_slotu": "2026-12-08T08:00:00Z"
     },
     {
       "tryb": "soloShowdown",
@@ -36,12 +36,6 @@
       "mapa_poprzednia": "Pincer Movement",
       "mapa_aktualna": "Stroke of Luck",
       "koniec_aktualnego_slotu": "2026-12-08T02:00:00Z"
-    },
-    {
-      "tryb": "superHockey",
-      "mapa_poprzednia": "Puck City",
-      "mapa_aktualna": "Brawley Cup",
-      "koniec_aktualnego_slotu": "2026-12-07T08:00:00Z"
     },
     {
       "tryb": "tagTeam",
@@ -80,10 +74,10 @@
       "koniec_aktualnego_slotu": "2026-12-08T04:00:00Z"
     },
     {
-      "tryb": "hotZone",
-      "mapa_poprzednia": "Open Business",
-      "mapa_aktualna": "Dueling Beetles",
-      "koniec_aktualnego_slotu": "2026-12-07T08:00:00Z"
+      "tryb": "soloShowdown",
+      "mapa_poprzednia": "Dueling Beetles",
+      "mapa_aktualna": "Flying Fantasies",
+      "koniec_aktualnego_slotu": "2026-12-07T10:00:00Z"
     }
   ]
 }
