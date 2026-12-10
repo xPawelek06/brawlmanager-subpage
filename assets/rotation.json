@@ -1,11 +1,11 @@
 {
-  "aktualizowano": "2026-12-10T06:08:39Z",
+  "aktualizowano": "2026-12-10T08:08:49Z",
   "sloty": [
     {
       "tryb": "brawlBall",
-      "mapa_poprzednia": "Sunny Soccer",
-      "mapa_aktualna": "Front Tackle",
-      "koniec_aktualnego_slotu": "2026-12-10T08:00:00Z"
+      "mapa_poprzednia": "Front Tackle",
+      "mapa_aktualna": "Pump It Up",
+      "koniec_aktualnego_slotu": "2026-12-11T08:00:00Z"
     },
     {
       "tryb": "soloShowdown",
@@ -74,10 +74,10 @@
       "koniec_aktualnego_slotu": "2026-12-11T04:00:00Z"
     },
     {
-      "tryb": "hotZone",
-      "mapa_poprzednia": "Open Business",
-      "mapa_aktualna": "Dueling Beetles",
-      "koniec_aktualnego_slotu": "2026-12-10T08:00:00Z"
+      "tryb": "soloShowdown",
+      "mapa_poprzednia": "Dueling Beetles",
+      "mapa_aktualna": "Flying Fantasies",
+      "koniec_aktualnego_slotu": "2026-12-10T10:00:00Z"
     }
   ]
 }
