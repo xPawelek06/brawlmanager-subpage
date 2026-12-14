@@ -1,11 +1,11 @@
 {
-  "aktualizowano": "2026-12-14T06:13:28Z",
+  "aktualizowano": "2026-12-14T08:13:34Z",
   "sloty": [
     {
       "tryb": "brawlBall",
-      "mapa_poprzednia": "Sneaky Fields",
-      "mapa_aktualna": "Backyard Bowl",
-      "koniec_aktualnego_slotu": "2026-12-14T08:00:00Z"
+      "mapa_poprzednia": "Backyard Bowl",
+      "mapa_aktualna": "Spiraling Out",
+      "koniec_aktualnego_slotu": "2026-12-15T08:00:00Z"
     },
     {
       "tryb": "soloShowdown",
@@ -86,10 +86,10 @@
       "koniec_aktualnego_slotu": "2026-12-15T04:00:00Z"
     },
     {
-      "tryb": "hotZone",
-      "mapa_poprzednia": "Open Business",
-      "mapa_aktualna": "Dueling Beetles",
-      "koniec_aktualnego_slotu": "2026-12-14T08:00:00Z"
+      "tryb": "soloShowdown",
+      "mapa_poprzednia": "Dueling Beetles",
+      "mapa_aktualna": "Flying Fantasies",
+      "koniec_aktualnego_slotu": "2026-12-14T10:00:00Z"
     }
   ]
 }
