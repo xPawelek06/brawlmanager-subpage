@@ -1,11 +1,11 @@
 {
-  "aktualizowano": "2026-12-16T06:13:28Z",
+  "aktualizowano": "2026-12-16T08:28:41Z",
   "sloty": [
     {
       "tryb": "brawlBall",
-      "mapa_poprzednia": "Spiraling Out",
-      "mapa_aktualna": "Human Nature",
-      "koniec_aktualnego_slotu": "2026-12-16T08:00:00Z"
+      "mapa_poprzednia": "Human Nature",
+      "mapa_aktualna": "Pinball Dreams",
+      "koniec_aktualnego_slotu": "2026-12-17T08:00:00Z"
     },
     {
       "tryb": "soloShowdown",
@@ -56,6 +56,24 @@
       "koniec_aktualnego_slotu": "2026-12-16T16:00:00Z"
     },
     {
+      "tryb": "searchAndDestroy",
+      "mapa_poprzednia": "Patchwork Peril",
+      "mapa_aktualna": "Search & Destroy",
+      "koniec_aktualnego_slotu": "2026-12-21T08:00:00Z"
+    },
+    {
+      "tryb": "searchAndDestroy",
+      "mapa_poprzednia": "Roundabout Rumble",
+      "mapa_aktualna": "Brawl Clutch",
+      "koniec_aktualnego_slotu": "2026-12-21T08:00:00Z"
+    },
+    {
+      "tryb": "searchAndDestroy",
+      "mapa_poprzednia": "Quadrant Clash",
+      "mapa_aktualna": "Jingle Brawl the Way",
+      "koniec_aktualnego_slotu": "2026-12-21T08:00:00Z"
+    },
+    {
       "tryb": "airHockey",
       "mapa_poprzednia": "Arabesque",
       "mapa_aktualna": "Nullscapes",
@@ -86,10 +104,10 @@
       "koniec_aktualnego_slotu": "2026-12-17T04:00:00Z"
     },
     {
-      "tryb": "hotZone",
-      "mapa_poprzednia": "Open Business",
-      "mapa_aktualna": "Dueling Beetles",
-      "koniec_aktualnego_slotu": "2026-12-16T08:00:00Z"
+      "tryb": "soloShowdown",
+      "mapa_poprzednia": "Dueling Beetles",
+      "mapa_aktualna": "Flying Fantasies",
+      "koniec_aktualnego_slotu": "2026-12-16T10:00:00Z"
     }
   ]
 }
