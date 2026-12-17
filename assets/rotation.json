@@ -1,11 +1,11 @@
 {
-  "aktualizowano": "2026-12-17T06:13:34Z",
+  "aktualizowano": "2026-12-17T08:03:53Z",
   "sloty": [
     {
       "tryb": "brawlBall",
-      "mapa_poprzednia": "Human Nature",
-      "mapa_aktualna": "Pinball Dreams",
-      "koniec_aktualnego_slotu": "2026-12-17T08:00:00Z"
+      "mapa_poprzednia": "Pinball Dreams",
+      "mapa_aktualna": "Pinhole Punt",
+      "koniec_aktualnego_slotu": "2026-12-18T08:00:00Z"
     },
     {
       "tryb": "soloShowdown",
@@ -36,18 +36,6 @@
       "mapa_poprzednia": "Think Ahead",
       "mapa_aktualna": "Jungle Top",
       "koniec_aktualnego_slotu": "2026-12-18T02:00:00Z"
-    },
-    {
-      "tryb": "hotZone2v2",
-      "mapa_poprzednia": "Brawley Cup",
-      "mapa_aktualna": "Mirror Point",
-      "koniec_aktualnego_slotu": "2026-12-17T08:00:00Z"
-    },
-    {
-      "tryb": "knockout2v2",
-      "mapa_poprzednia": "Solitary Deep Sea Fish",
-      "mapa_aktualna": "Blocky Blockade",
-      "koniec_aktualnego_slotu": "2026-12-17T08:00:00Z"
     },
     {
       "tryb": "tagTeam",
@@ -104,10 +92,10 @@
       "koniec_aktualnego_slotu": "2026-12-18T04:00:00Z"
     },
     {
-      "tryb": "hotZone",
-      "mapa_poprzednia": "Open Business",
-      "mapa_aktualna": "Dueling Beetles",
-      "koniec_aktualnego_slotu": "2026-12-17T08:00:00Z"
+      "tryb": "soloShowdown",
+      "mapa_poprzednia": "Dueling Beetles",
+      "mapa_aktualna": "Flying Fantasies",
+      "koniec_aktualnego_slotu": "2026-12-17T10:00:00Z"
     }
   ]
 }
