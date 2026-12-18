@@ -1,5 +1,5 @@
 {
-  "aktualizowano": "2026-12-18T12:03:54Z",
+  "aktualizowano": "2026-12-18T14:03:57Z",
   "sloty": [
     {
       "tryb": "brawlBall",
@@ -81,9 +81,9 @@
     },
     {
       "tryb": "brawlArena",
-      "mapa_poprzednia": "Brawler's Rift",
-      "mapa_aktualna": "Crimson Divide",
-      "koniec_aktualnego_slotu": "2026-12-18T14:00:00Z"
+      "mapa_poprzednia": "Crimson Divide",
+      "mapa_aktualna": "Silver Highlands",
+      "koniec_aktualnego_slotu": "2026-12-19T14:00:00Z"
     },
     {
       "tryb": "knockout5V5",
@@ -99,9 +99,9 @@
     },
     {
       "tryb": "brawlBall",
-      "mapa_poprzednia": "Makeshift Scaffolding",
-      "mapa_aktualna": "Backyard Bowl",
-      "koniec_aktualnego_slotu": "2026-12-18T14:00:00Z"
+      "mapa_poprzednia": "Backyard Bowl",
+      "mapa_aktualna": "Beach Ball",
+      "koniec_aktualnego_slotu": "2026-12-18T16:00:00Z"
     }
   ]
 }
