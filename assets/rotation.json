@@ -1,11 +1,11 @@
 {
-  "aktualizowano": "2026-12-19T06:03:49Z",
+  "aktualizowano": "2026-12-19T08:04:00Z",
   "sloty": [
     {
       "tryb": "brawlBall",
-      "mapa_poprzednia": "Pinhole Punt",
-      "mapa_aktualna": "Bustling Business",
-      "koniec_aktualnego_slotu": "2026-12-19T08:00:00Z"
+      "mapa_poprzednia": "Bustling Business",
+      "mapa_aktualna": "In Demand",
+      "koniec_aktualnego_slotu": "2026-12-20T08:00:00Z"
     },
     {
       "tryb": "soloShowdown",
@@ -39,9 +39,9 @@
     },
     {
       "tryb": "presentPlunder",
-      "mapa_poprzednia": "Blocky Blockade",
-      "mapa_aktualna": "Maze Creep",
-      "koniec_aktualnego_slotu": "2026-12-19T08:00:00Z"
+      "mapa_poprzednia": "Maze Creep",
+      "mapa_aktualna": "Walk In Walk Out",
+      "koniec_aktualnego_slotu": "2026-12-20T08:00:00Z"
     },
     {
       "tryb": "tagTeam",
@@ -98,10 +98,10 @@
       "koniec_aktualnego_slotu": "2026-12-20T04:00:00Z"
     },
     {
-      "tryb": "hotZone",
-      "mapa_poprzednia": "Open Business",
-      "mapa_aktualna": "Dueling Beetles",
-      "koniec_aktualnego_slotu": "2026-12-19T08:00:00Z"
+      "tryb": "soloShowdown",
+      "mapa_poprzednia": "Dueling Beetles",
+      "mapa_aktualna": "Flying Fantasies",
+      "koniec_aktualnego_slotu": "2026-12-19T10:00:00Z"
     }
   ]
 }
