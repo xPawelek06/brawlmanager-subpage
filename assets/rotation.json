@@ -1,11 +1,11 @@
 {
-  "aktualizowano": "2026-12-21T06:18:50Z",
+  "aktualizowano": "2026-12-21T08:18:56Z",
   "sloty": [
     {
       "tryb": "brawlBall",
-      "mapa_poprzednia": "In Demand",
-      "mapa_aktualna": "Passing Through",
-      "koniec_aktualnego_slotu": "2026-12-21T08:00:00Z"
+      "mapa_poprzednia": "Passing Through",
+      "mapa_aktualna": "Match 1123581321",
+      "koniec_aktualnego_slotu": "2026-12-22T08:00:00Z"
     },
     {
       "tryb": "soloShowdown",
@@ -38,34 +38,10 @@
       "koniec_aktualnego_slotu": "2026-12-22T02:00:00Z"
     },
     {
-      "tryb": "presentPlunder",
-      "mapa_poprzednia": "Walk In Walk Out",
-      "mapa_aktualna": "Trophy Trespass",
-      "koniec_aktualnego_slotu": "2026-12-21T08:00:00Z"
-    },
-    {
       "tryb": "tagTeam",
       "mapa_poprzednia": "Layer Cake",
       "mapa_aktualna": "False Sense Of Security",
       "koniec_aktualnego_slotu": "2026-12-21T16:00:00Z"
-    },
-    {
-      "tryb": "searchAndDestroy",
-      "mapa_poprzednia": "Patchwork Peril",
-      "mapa_aktualna": "Search & Destroy",
-      "koniec_aktualnego_slotu": "2026-12-21T08:00:00Z"
-    },
-    {
-      "tryb": "searchAndDestroy",
-      "mapa_poprzednia": "Roundabout Rumble",
-      "mapa_aktualna": "Brawl Clutch",
-      "koniec_aktualnego_slotu": "2026-12-21T08:00:00Z"
-    },
-    {
-      "tryb": "searchAndDestroy",
-      "mapa_poprzednia": "Quadrant Clash",
-      "mapa_aktualna": "Jingle Brawl the Way",
-      "koniec_aktualnego_slotu": "2026-12-21T08:00:00Z"
     },
     {
       "tryb": "airHockey",
@@ -98,10 +74,10 @@
       "koniec_aktualnego_slotu": "2026-12-22T04:00:00Z"
     },
     {
-      "tryb": "hotZone",
-      "mapa_poprzednia": "Open Business",
-      "mapa_aktualna": "Dueling Beetles",
-      "koniec_aktualnego_slotu": "2026-12-21T08:00:00Z"
+      "tryb": "soloShowdown",
+      "mapa_poprzednia": "Dueling Beetles",
+      "mapa_aktualna": "Flying Fantasies",
+      "koniec_aktualnego_slotu": "2026-12-21T10:00:00Z"
     }
   ]
 }
