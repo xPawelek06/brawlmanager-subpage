@@ -1,5 +1,5 @@
 {
-  "aktualizowano": "2026-12-26T17:06:56Z",
+  "aktualizowano": "2026-12-26T20:07:08Z",
   "sloty": [
     {
       "tryb": "brawlBall",
@@ -9,75 +9,75 @@
     },
     {
       "tryb": "soloShowdown",
-      "mapa_poprzednia": "Cavern Churn",
-      "mapa_aktualna": "Rice Field",
-      "koniec_aktualnego_slotu": "2026-12-26T20:00:00Z"
+      "mapa_poprzednia": "Rice Field",
+      "mapa_aktualna": "Kroket",
+      "koniec_aktualnego_slotu": "2026-12-27T20:00:00Z"
     },
     {
-      "tryb": "knockout",
-      "mapa_poprzednia": "Hard Rock Mine",
-      "mapa_aktualna": "Goldarm Gulch",
-      "koniec_aktualnego_slotu": "2026-12-26T20:00:00Z"
+      "tryb": "heist",
+      "mapa_poprzednia": "Goldarm Gulch",
+      "mapa_aktualna": "Kaboom Canyon",
+      "koniec_aktualnego_slotu": "2026-12-26T23:00:00Z"
     },
     {
-      "tryb": "knockout",
-      "mapa_poprzednia": "Crystal Arcade",
-      "mapa_aktualna": "Belle's Rock",
-      "koniec_aktualnego_slotu": "2026-12-26T20:00:00Z"
+      "tryb": "heist",
+      "mapa_poprzednia": "Belle's Rock",
+      "mapa_aktualna": "Safe Zone",
+      "koniec_aktualnego_slotu": "2026-12-26T23:00:00Z"
     },
     {
-      "tryb": "knockout",
-      "mapa_poprzednia": "Deathcap Trap",
-      "mapa_aktualna": "Deep End",
-      "koniec_aktualnego_slotu": "2026-12-26T20:00:00Z"
+      "tryb": "heist",
+      "mapa_poprzednia": "Deep End",
+      "mapa_aktualna": "Hot Potato",
+      "koniec_aktualnego_slotu": "2026-12-26T23:00:00Z"
     },
     {
-      "tryb": "knockout",
-      "mapa_poprzednia": "Gem Fort",
-      "mapa_aktualna": "Flaring Phoenix",
-      "koniec_aktualnego_slotu": "2026-12-26T20:00:00Z"
+      "tryb": "heist",
+      "mapa_poprzednia": "Flaring Phoenix",
+      "mapa_aktualna": "Bridge Too Far",
+      "koniec_aktualnego_slotu": "2026-12-26T23:00:00Z"
     },
     {
-      "tryb": "knockout",
-      "mapa_poprzednia": "Undermine",
-      "mapa_aktualna": "Flowing Springs",
-      "koniec_aktualnego_slotu": "2026-12-26T20:00:00Z"
+      "tryb": "heist",
+      "mapa_poprzednia": "Flowing Springs",
+      "mapa_aktualna": "Pit Stop",
+      "koniec_aktualnego_slotu": "2026-12-26T23:00:00Z"
     },
     {
-      "tryb": "knockout",
-      "mapa_poprzednia": "Double Swoosh",
-      "mapa_aktualna": "New Perspective",
-      "koniec_aktualnego_slotu": "2026-12-26T20:00:00Z"
+      "tryb": "heist",
+      "mapa_poprzednia": "New Perspective",
+      "mapa_aktualna": "GG 2.0",
+      "koniec_aktualnego_slotu": "2026-12-26T23:00:00Z"
     },
     {
-      "tryb": "knockout",
-      "mapa_poprzednia": "Rustic Arcade",
-      "mapa_aktualna": "Out in the Open",
-      "koniec_aktualnego_slotu": "2026-12-26T20:00:00Z"
+      "tryb": "heist",
+      "mapa_poprzednia": "Out in the Open",
+      "mapa_aktualna": "Plain Text",
+      "koniec_aktualnego_slotu": "2026-12-26T23:00:00Z"
     },
     {
-      "tryb": "knockout",
-      "mapa_poprzednia": "Open Space",
-      "mapa_aktualna": "Healthy Middle Ground",
-      "koniec_aktualnego_slotu": "2026-12-26T20:00:00Z"
+      "tryb": "heist",
+      "mapa_poprzednia": "Healthy Middle Ground",
+      "mapa_aktualna": "Subway Turfers",
+      "koniec_aktualnego_slotu": "2026-12-26T23:00:00Z"
     },
     {
-      "tryb": "knockout",
-      "mapa_poprzednia": "Local Restaurants",
-      "mapa_aktualna": "Four Levels",
-      "koniec_aktualnego_slotu": "2026-12-26T20:00:00Z"
+      "tryb": "heist",
+      "mapa_poprzednia": "Four Levels",
+      "mapa_aktualna": "Zip Zap Zoom",
+      "koniec_aktualnego_slotu": "2026-12-26T23:00:00Z"
     },
     {
-      "tryb": "knockout",
-      "mapa_poprzednia": "Lilygear Lake",
-      "mapa_aktualna": "New Horizons",
-      "koniec_aktualnego_slotu": "2026-12-26T20:00:00Z"
+      "tryb": "heist",
+      "mapa_poprzednia": "New Horizons",
+      "mapa_aktualna": "Ghoulish Lagoon",
+      "koniec_aktualnego_slotu": "2026-12-26T23:00:00Z"
     },
     {
-      "tryb": "knockout",
-      "mapa_poprzednia": "On a Roll",
-      "mapa_aktualna": "H for...",
-      "koniec_aktualnego_slotu": "2026-12-26T20:00:00Z"
+      "tryb": "heist",
+      "mapa_poprzednia": "H for...",
+      "mapa_aktualna": "Corner Cave",
+      "koniec_aktualnego_slotu": "2026-12-26T23:00:00Z"
     }
   ]
 }
