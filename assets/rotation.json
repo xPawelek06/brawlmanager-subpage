@@ -1,5 +1,5 @@
 {
-  "aktualizowano": "2026-12-26T08:10:16Z",
+  "aktualizowano": "2026-12-26T11:06:57Z",
   "sloty": [
     {
       "tryb": "brawlBall",
@@ -14,70 +14,70 @@
       "koniec_aktualnego_slotu": "2026-12-26T20:00:00Z"
     },
     {
-      "tryb": "soloShowdown",
-      "mapa_poprzednia": "Whisper Vale",
-      "mapa_aktualna": "Skull Creek",
-      "koniec_aktualnego_slotu": "2026-12-26T11:00:00Z"
+      "tryb": "brawlBall",
+      "mapa_poprzednia": "Skull Creek",
+      "mapa_aktualna": "Triple Dribble",
+      "koniec_aktualnego_slotu": "2026-12-26T14:00:00Z"
     },
     {
-      "tryb": "soloShowdown",
-      "mapa_poprzednia": "Reach for the Stars",
-      "mapa_aktualna": "Rockwall Brawl",
-      "koniec_aktualnego_slotu": "2026-12-26T11:00:00Z"
+      "tryb": "brawlBall",
+      "mapa_poprzednia": "Rockwall Brawl",
+      "mapa_aktualna": "Pinhole Punt",
+      "koniec_aktualnego_slotu": "2026-12-26T14:00:00Z"
     },
     {
-      "tryb": "soloShowdown",
-      "mapa_poprzednia": "Rice Field",
-      "mapa_aktualna": "Feast or Famine",
-      "koniec_aktualnego_slotu": "2026-12-26T11:00:00Z"
+      "tryb": "brawlBall",
+      "mapa_poprzednia": "Feast or Famine",
+      "mapa_aktualna": "Sneaky Fields",
+      "koniec_aktualnego_slotu": "2026-12-26T14:00:00Z"
     },
     {
-      "tryb": "soloShowdown",
-      "mapa_poprzednia": "New Perspective",
-      "mapa_aktualna": "Cavern Churn",
-      "koniec_aktualnego_slotu": "2026-12-26T11:00:00Z"
+      "tryb": "brawlBall",
+      "mapa_poprzednia": "Cavern Churn",
+      "mapa_aktualna": "Sunny Soccer",
+      "koniec_aktualnego_slotu": "2026-12-26T14:00:00Z"
     },
     {
-      "tryb": "soloShowdown",
-      "mapa_poprzednia": "Sudden Movements",
-      "mapa_aktualna": "Acid Lakes",
-      "koniec_aktualnego_slotu": "2026-12-26T11:00:00Z"
+      "tryb": "brawlBall",
+      "mapa_poprzednia": "Acid Lakes",
+      "mapa_aktualna": "Triple Dribble",
+      "koniec_aktualnego_slotu": "2026-12-26T14:00:00Z"
     },
     {
-      "tryb": "soloShowdown",
-      "mapa_poprzednia": "Slippery Showdown",
-      "mapa_aktualna": "Flying Fantasies",
-      "koniec_aktualnego_slotu": "2026-12-26T11:00:00Z"
+      "tryb": "brawlBall",
+      "mapa_poprzednia": "Flying Fantasies",
+      "mapa_aktualna": "Center Stage",
+      "koniec_aktualnego_slotu": "2026-12-26T14:00:00Z"
     },
     {
-      "tryb": "soloShowdown",
-      "mapa_poprzednia": "Rice Field",
-      "mapa_aktualna": "Double Trouble",
-      "koniec_aktualnego_slotu": "2026-12-26T11:00:00Z"
+      "tryb": "brawlBall",
+      "mapa_poprzednia": "Double Trouble",
+      "mapa_aktualna": "In Demand",
+      "koniec_aktualnego_slotu": "2026-12-26T14:00:00Z"
     },
     {
-      "tryb": "soloShowdown",
-      "mapa_poprzednia": "Silver Highlands",
-      "mapa_aktualna": "Safety Center",
-      "koniec_aktualnego_slotu": "2026-12-26T11:00:00Z"
+      "tryb": "brawlBall",
+      "mapa_poprzednia": "Safety Center",
+      "mapa_aktualna": "Beach Ball",
+      "koniec_aktualnego_slotu": "2026-12-26T14:00:00Z"
     },
     {
-      "tryb": "soloShowdown",
-      "mapa_poprzednia": "Insane Streamer",
-      "mapa_aktualna": "Core of Orbit",
-      "koniec_aktualnego_slotu": "2026-12-26T11:00:00Z"
+      "tryb": "brawlBall",
+      "mapa_poprzednia": "Core of Orbit",
+      "mapa_aktualna": "Passing Through",
+      "koniec_aktualnego_slotu": "2026-12-26T14:00:00Z"
     },
     {
-      "tryb": "soloShowdown",
-      "mapa_poprzednia": "WALKING ON HOT SAND",
-      "mapa_aktualna": "Waveform",
-      "koniec_aktualnego_slotu": "2026-12-26T11:00:00Z"
+      "tryb": "brawlBall",
+      "mapa_poprzednia": "Waveform",
+      "mapa_aktualna": "Human Nature",
+      "koniec_aktualnego_slotu": "2026-12-26T14:00:00Z"
     },
     {
-      "tryb": "soloShowdown",
-      "mapa_poprzednia": "Dueling Beetles",
-      "mapa_aktualna": "Lilypond Grove",
-      "koniec_aktualnego_slotu": "2026-12-26T11:00:00Z"
+      "tryb": "brawlBall",
+      "mapa_poprzednia": "Lilypond Grove",
+      "mapa_aktualna": "Backyard Bowl",
+      "koniec_aktualnego_slotu": "2026-12-26T14:00:00Z"
     }
   ]
 }
