@@ -1,5 +1,5 @@
 {
-  "aktualizowano": "2026-12-26T23:07:00Z",
+  "aktualizowano": "2026-12-27T02:06:54Z",
   "sloty": [
     {
       "tryb": "brawlBall",
@@ -14,70 +14,70 @@
       "koniec_aktualnego_slotu": "2026-12-27T20:00:00Z"
     },
     {
-      "tryb": "airHockey",
-      "mapa_poprzednia": "Kaboom Canyon",
-      "mapa_aktualna": "Super Center",
-      "koniec_aktualnego_slotu": "2026-12-27T02:00:00Z"
+      "tryb": "bounty",
+      "mapa_poprzednia": "Super Center",
+      "mapa_aktualna": "Shooting Star",
+      "koniec_aktualnego_slotu": "2026-12-27T05:00:00Z"
     },
     {
-      "tryb": "airHockey",
-      "mapa_poprzednia": "Safe Zone",
-      "mapa_aktualna": "Slippery Slap",
-      "koniec_aktualnego_slotu": "2026-12-27T02:00:00Z"
+      "tryb": "bounty",
+      "mapa_poprzednia": "Slippery Slap",
+      "mapa_aktualna": "Hideout",
+      "koniec_aktualnego_slotu": "2026-12-27T05:00:00Z"
     },
     {
-      "tryb": "airHockey",
-      "mapa_poprzednia": "Hot Potato",
-      "mapa_aktualna": "Bouncy Bowl",
-      "koniec_aktualnego_slotu": "2026-12-27T02:00:00Z"
+      "tryb": "bounty",
+      "mapa_poprzednia": "Bouncy Bowl",
+      "mapa_aktualna": "Layer Cake",
+      "koniec_aktualnego_slotu": "2026-12-27T05:00:00Z"
     },
     {
-      "tryb": "airHockey",
-      "mapa_poprzednia": "Bridge Too Far",
-      "mapa_aktualna": "Below Zero",
-      "koniec_aktualnego_slotu": "2026-12-27T02:00:00Z"
+      "tryb": "bounty",
+      "mapa_poprzednia": "Below Zero",
+      "mapa_aktualna": "Dry Season",
+      "koniec_aktualnego_slotu": "2026-12-27T05:00:00Z"
     },
     {
-      "tryb": "airHockey",
-      "mapa_poprzednia": "Pit Stop",
-      "mapa_aktualna": "Cool Box",
-      "koniec_aktualnego_slotu": "2026-12-27T02:00:00Z"
+      "tryb": "bounty",
+      "mapa_poprzednia": "Cool Box",
+      "mapa_aktualna": "No Excuses",
+      "koniec_aktualnego_slotu": "2026-12-27T05:00:00Z"
     },
     {
-      "tryb": "airHockey",
-      "mapa_poprzednia": "GG 2.0",
-      "mapa_aktualna": "Starr Garden",
-      "koniec_aktualnego_slotu": "2026-12-27T02:00:00Z"
+      "tryb": "bounty",
+      "mapa_poprzednia": "Starr Garden",
+      "mapa_aktualna": "Don't turn around",
+      "koniec_aktualnego_slotu": "2026-12-27T05:00:00Z"
     },
     {
-      "tryb": "airHockey",
-      "mapa_poprzednia": "Plain Text",
-      "mapa_aktualna": "H is for Holiday",
-      "koniec_aktualnego_slotu": "2026-12-27T02:00:00Z"
+      "tryb": "bounty",
+      "mapa_poprzednia": "H is for Holiday",
+      "mapa_aktualna": "Side by Side",
+      "koniec_aktualnego_slotu": "2026-12-27T05:00:00Z"
     },
     {
-      "tryb": "airHockey",
-      "mapa_poprzednia": "Subway Turfers",
-      "mapa_aktualna": "Hyperspace",
-      "koniec_aktualnego_slotu": "2026-12-27T02:00:00Z"
+      "tryb": "bounty",
+      "mapa_poprzednia": "Hyperspace",
+      "mapa_aktualna": "Brace for Impact",
+      "koniec_aktualnego_slotu": "2026-12-27T05:00:00Z"
     },
     {
-      "tryb": "airHockey",
-      "mapa_poprzednia": "Zip Zap Zoom",
-      "mapa_aktualna": "Cabin Fever",
-      "koniec_aktualnego_slotu": "2026-12-27T02:00:00Z"
+      "tryb": "bounty",
+      "mapa_poprzednia": "Cabin Fever",
+      "mapa_aktualna": "Wall Hugging",
+      "koniec_aktualnego_slotu": "2026-12-27T05:00:00Z"
     },
     {
-      "tryb": "airHockey",
-      "mapa_poprzednia": "Ghoulish Lagoon",
-      "mapa_aktualna": "Tip Toe",
-      "koniec_aktualnego_slotu": "2026-12-27T02:00:00Z"
+      "tryb": "bounty",
+      "mapa_poprzednia": "Tip Toe",
+      "mapa_aktualna": "Starrburst",
+      "koniec_aktualnego_slotu": "2026-12-27T05:00:00Z"
     },
     {
-      "tryb": "airHockey",
-      "mapa_poprzednia": "Corner Cave",
-      "mapa_aktualna": "Slippery Showdown",
-      "koniec_aktualnego_slotu": "2026-12-27T02:00:00Z"
+      "tryb": "bounty",
+      "mapa_poprzednia": "Slippery Showdown",
+      "mapa_aktualna": "Choral Chambers",
+      "koniec_aktualnego_slotu": "2026-12-27T05:00:00Z"
     }
   ]
 }
