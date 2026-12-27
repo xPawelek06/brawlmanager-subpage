@@ -1,11 +1,11 @@
 {
-  "aktualizowano": "2026-12-27T05:07:05Z",
+  "aktualizowano": "2026-12-27T08:07:18Z",
   "sloty": [
     {
       "tryb": "brawlBall",
-      "mapa_poprzednia": "Triple Dribble",
-      "mapa_aktualna": "Sneaky Fields",
-      "koniec_aktualnego_slotu": "2026-12-27T08:00:00Z"
+      "mapa_poprzednia": "Sneaky Fields",
+      "mapa_aktualna": "Backyard Bowl",
+      "koniec_aktualnego_slotu": "2026-12-28T08:00:00Z"
     },
     {
       "tryb": "soloShowdown",
@@ -14,70 +14,76 @@
       "koniec_aktualnego_slotu": "2026-12-27T20:00:00Z"
     },
     {
-      "tryb": "deathmatch",
-      "mapa_poprzednia": "Shooting Star",
-      "mapa_aktualna": "Twentyfive to Two",
-      "koniec_aktualnego_slotu": "2026-12-27T08:00:00Z"
+      "tryb": "gemGrab",
+      "mapa_poprzednia": "Twentyfive to Two",
+      "mapa_aktualna": "On a Roll",
+      "koniec_aktualnego_slotu": "2026-12-28T00:00:00Z"
     },
     {
-      "tryb": "deathmatch",
-      "mapa_poprzednia": "Hideout",
-      "mapa_aktualna": "Time Flies",
-      "koniec_aktualnego_slotu": "2026-12-27T08:00:00Z"
+      "tryb": "heist",
+      "mapa_poprzednia": "Time Flies",
+      "mapa_aktualna": "Quintillion",
+      "koniec_aktualnego_slotu": "2026-12-27T18:00:00Z"
     },
     {
-      "tryb": "deathmatch",
-      "mapa_poprzednia": "Layer Cake",
-      "mapa_aktualna": "Catacombs",
-      "koniec_aktualnego_slotu": "2026-12-27T08:00:00Z"
+      "tryb": "duoShowdown",
+      "mapa_poprzednia": "Catacombs",
+      "mapa_aktualna": "Kroket",
+      "koniec_aktualnego_slotu": "2026-12-27T20:00:00Z"
     },
     {
-      "tryb": "deathmatch",
-      "mapa_poprzednia": "Dry Season",
-      "mapa_aktualna": "Deathmatch",
-      "koniec_aktualnego_slotu": "2026-12-27T08:00:00Z"
+      "tryb": "knockout",
+      "mapa_poprzednia": "Deathmatch",
+      "mapa_aktualna": "Sound Waves",
+      "koniec_aktualnego_slotu": "2026-12-28T02:00:00Z"
     },
     {
-      "tryb": "deathmatch",
-      "mapa_poprzednia": "No Excuses",
-      "mapa_aktualna": "Pound of Mass",
-      "koniec_aktualnego_slotu": "2026-12-27T08:00:00Z"
+      "tryb": "presentPlunder",
+      "mapa_poprzednia": "Daylight Robbery",
+      "mapa_aktualna": "Ocean's Six",
+      "koniec_aktualnego_slotu": "2026-12-28T08:00:00Z"
     },
     {
-      "tryb": "deathmatch",
-      "mapa_poprzednia": "Don't turn around",
-      "mapa_aktualna": "Wonderland",
-      "koniec_aktualnego_slotu": "2026-12-27T08:00:00Z"
+      "tryb": "tagTeam",
+      "mapa_poprzednia": "Pound of Mass",
+      "mapa_aktualna": "The Great Mighty Lou",
+      "koniec_aktualnego_slotu": "2026-12-27T16:00:00Z"
     },
     {
-      "tryb": "deathmatch",
-      "mapa_poprzednia": "Side by Side",
-      "mapa_aktualna": "WALKING ON HOT SAND",
-      "koniec_aktualnego_slotu": "2026-12-27T08:00:00Z"
+      "tryb": "airHockey",
+      "mapa_poprzednia": "Wonderland",
+      "mapa_aktualna": "Arabesque",
+      "koniec_aktualnego_slotu": "2026-12-27T10:00:00Z"
     },
     {
-      "tryb": "deathmatch",
-      "mapa_poprzednia": "Brace for Impact",
-      "mapa_aktualna": "Too Gimmicky 2",
-      "koniec_aktualnego_slotu": "2026-12-27T08:00:00Z"
+      "tryb": "trioShowdown",
+      "mapa_poprzednia": "WALKING ON HOT SAND",
+      "mapa_aktualna": "Kroket",
+      "koniec_aktualnego_slotu": "2026-12-27T20:00:00Z"
     },
     {
-      "tryb": "deathmatch",
-      "mapa_poprzednia": "Wall Hugging",
-      "mapa_aktualna": "Palette Hangout",
-      "koniec_aktualnego_slotu": "2026-12-27T08:00:00Z"
+      "tryb": "brawlArena",
+      "mapa_poprzednia": "Too Gimmicky 2",
+      "mapa_aktualna": "Knockout Grounds",
+      "koniec_aktualnego_slotu": "2026-12-27T14:00:00Z"
     },
     {
-      "tryb": "deathmatch",
-      "mapa_poprzednia": "Starrburst",
-      "mapa_aktualna": "Hello Always Ends With a Goodbye",
-      "koniec_aktualnego_slotu": "2026-12-27T08:00:00Z"
+      "tryb": "deathmatch5v5",
+      "mapa_poprzednia": "Palette Hangout",
+      "mapa_aktualna": "Island Of Finality",
+      "koniec_aktualnego_slotu": "2026-12-27T12:00:00Z"
     },
     {
-      "tryb": "deathmatch",
-      "mapa_poprzednia": "Choral Chambers",
-      "mapa_aktualna": "Attrition",
-      "koniec_aktualnego_slotu": "2026-12-27T08:00:00Z"
+      "tryb": "basketBrawl",
+      "mapa_poprzednia": "Hello Always Ends With a Goodbye",
+      "mapa_aktualna": "Pocket Pass",
+      "koniec_aktualnego_slotu": "2026-12-28T04:00:00Z"
+    },
+    {
+      "tryb": "soloShowdown",
+      "mapa_poprzednia": "Attrition",
+      "mapa_aktualna": "Flying Fantasies",
+      "koniec_aktualnego_slotu": "2026-12-27T10:00:00Z"
     }
   ]
 }
