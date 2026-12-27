@@ -1,5 +1,5 @@
 {
-  "aktualizowano": "2026-12-27T02:06:54Z",
+  "aktualizowano": "2026-12-27T05:07:05Z",
   "sloty": [
     {
       "tryb": "brawlBall",
@@ -14,70 +14,70 @@
       "koniec_aktualnego_slotu": "2026-12-27T20:00:00Z"
     },
     {
-      "tryb": "bounty",
-      "mapa_poprzednia": "Super Center",
-      "mapa_aktualna": "Shooting Star",
-      "koniec_aktualnego_slotu": "2026-12-27T05:00:00Z"
+      "tryb": "deathmatch",
+      "mapa_poprzednia": "Shooting Star",
+      "mapa_aktualna": "Twentyfive to Two",
+      "koniec_aktualnego_slotu": "2026-12-27T08:00:00Z"
     },
     {
-      "tryb": "bounty",
-      "mapa_poprzednia": "Slippery Slap",
-      "mapa_aktualna": "Hideout",
-      "koniec_aktualnego_slotu": "2026-12-27T05:00:00Z"
+      "tryb": "deathmatch",
+      "mapa_poprzednia": "Hideout",
+      "mapa_aktualna": "Time Flies",
+      "koniec_aktualnego_slotu": "2026-12-27T08:00:00Z"
     },
     {
-      "tryb": "bounty",
-      "mapa_poprzednia": "Bouncy Bowl",
-      "mapa_aktualna": "Layer Cake",
-      "koniec_aktualnego_slotu": "2026-12-27T05:00:00Z"
+      "tryb": "deathmatch",
+      "mapa_poprzednia": "Layer Cake",
+      "mapa_aktualna": "Catacombs",
+      "koniec_aktualnego_slotu": "2026-12-27T08:00:00Z"
     },
     {
-      "tryb": "bounty",
-      "mapa_poprzednia": "Below Zero",
-      "mapa_aktualna": "Dry Season",
-      "koniec_aktualnego_slotu": "2026-12-27T05:00:00Z"
+      "tryb": "deathmatch",
+      "mapa_poprzednia": "Dry Season",
+      "mapa_aktualna": "Deathmatch",
+      "koniec_aktualnego_slotu": "2026-12-27T08:00:00Z"
     },
     {
-      "tryb": "bounty",
-      "mapa_poprzednia": "Cool Box",
-      "mapa_aktualna": "No Excuses",
-      "koniec_aktualnego_slotu": "2026-12-27T05:00:00Z"
+      "tryb": "deathmatch",
+      "mapa_poprzednia": "No Excuses",
+      "mapa_aktualna": "Pound of Mass",
+      "koniec_aktualnego_slotu": "2026-12-27T08:00:00Z"
     },
     {
-      "tryb": "bounty",
-      "mapa_poprzednia": "Starr Garden",
-      "mapa_aktualna": "Don't turn around",
-      "koniec_aktualnego_slotu": "2026-12-27T05:00:00Z"
+      "tryb": "deathmatch",
+      "mapa_poprzednia": "Don't turn around",
+      "mapa_aktualna": "Wonderland",
+      "koniec_aktualnego_slotu": "2026-12-27T08:00:00Z"
     },
     {
-      "tryb": "bounty",
-      "mapa_poprzednia": "H is for Holiday",
-      "mapa_aktualna": "Side by Side",
-      "koniec_aktualnego_slotu": "2026-12-27T05:00:00Z"
+      "tryb": "deathmatch",
+      "mapa_poprzednia": "Side by Side",
+      "mapa_aktualna": "WALKING ON HOT SAND",
+      "koniec_aktualnego_slotu": "2026-12-27T08:00:00Z"
     },
     {
-      "tryb": "bounty",
-      "mapa_poprzednia": "Hyperspace",
-      "mapa_aktualna": "Brace for Impact",
-      "koniec_aktualnego_slotu": "2026-12-27T05:00:00Z"
+      "tryb": "deathmatch",
+      "mapa_poprzednia": "Brace for Impact",
+      "mapa_aktualna": "Too Gimmicky 2",
+      "koniec_aktualnego_slotu": "2026-12-27T08:00:00Z"
     },
     {
-      "tryb": "bounty",
-      "mapa_poprzednia": "Cabin Fever",
-      "mapa_aktualna": "Wall Hugging",
-      "koniec_aktualnego_slotu": "2026-12-27T05:00:00Z"
+      "tryb": "deathmatch",
+      "mapa_poprzednia": "Wall Hugging",
+      "mapa_aktualna": "Palette Hangout",
+      "koniec_aktualnego_slotu": "2026-12-27T08:00:00Z"
     },
     {
-      "tryb": "bounty",
-      "mapa_poprzednia": "Tip Toe",
-      "mapa_aktualna": "Starrburst",
-      "koniec_aktualnego_slotu": "2026-12-27T05:00:00Z"
+      "tryb": "deathmatch",
+      "mapa_poprzednia": "Starrburst",
+      "mapa_aktualna": "Hello Always Ends With a Goodbye",
+      "koniec_aktualnego_slotu": "2026-12-27T08:00:00Z"
     },
     {
-      "tryb": "bounty",
-      "mapa_poprzednia": "Slippery Showdown",
-      "mapa_aktualna": "Choral Chambers",
-      "koniec_aktualnego_slotu": "2026-12-27T05:00:00Z"
+      "tryb": "deathmatch",
+      "mapa_poprzednia": "Choral Chambers",
+      "mapa_aktualna": "Attrition",
+      "koniec_aktualnego_slotu": "2026-12-27T08:00:00Z"
     }
   ]
 }
