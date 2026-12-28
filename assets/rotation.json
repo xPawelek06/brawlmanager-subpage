@@ -1,11 +1,11 @@
 {
-  "aktualizowano": "2026-12-28T06:05:52Z",
+  "aktualizowano": "2026-12-28T08:06:02Z",
   "sloty": [
     {
       "tryb": "brawlBall",
-      "mapa_poprzednia": "Sneaky Fields",
-      "mapa_aktualna": "Backyard Bowl",
-      "koniec_aktualnego_slotu": "2026-12-28T08:00:00Z"
+      "mapa_poprzednia": "Backyard Bowl",
+      "mapa_aktualna": "Spiraling Out",
+      "koniec_aktualnego_slotu": "2026-12-29T08:00:00Z"
     },
     {
       "tryb": "soloShowdown",
@@ -39,9 +39,9 @@
     },
     {
       "tryb": "presentPlunder",
-      "mapa_poprzednia": "Daylight Robbery",
-      "mapa_aktualna": "Ocean's Six",
-      "koniec_aktualnego_slotu": "2026-12-28T08:00:00Z"
+      "mapa_poprzednia": "Ocean's Six",
+      "mapa_aktualna": "Smugglers",
+      "koniec_aktualnego_slotu": "2026-12-29T08:00:00Z"
     },
     {
       "tryb": "bounty",
@@ -80,10 +80,10 @@
       "koniec_aktualnego_slotu": "2026-12-29T04:00:00Z"
     },
     {
-      "tryb": "hotZone",
-      "mapa_poprzednia": "Open Business",
-      "mapa_aktualna": "Dueling Beetles",
-      "koniec_aktualnego_slotu": "2026-12-28T08:00:00Z"
+      "tryb": "soloShowdown",
+      "mapa_poprzednia": "Dueling Beetles",
+      "mapa_aktualna": "Flying Fantasies",
+      "koniec_aktualnego_slotu": "2026-12-28T10:00:00Z"
     }
   ]
 }
