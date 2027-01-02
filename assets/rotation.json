@@ -1,11 +1,11 @@
 {
-  "aktualizowano": "2027-01-02T06:11:44Z",
+  "aktualizowano": "2027-01-02T08:11:48Z",
   "sloty": [
     {
       "tryb": "brawlBall",
-      "mapa_poprzednia": "Pinhole Punt",
-      "mapa_aktualna": "Bustling Business",
-      "koniec_aktualnego_slotu": "2027-01-02T08:00:00Z"
+      "mapa_poprzednia": "Bustling Business",
+      "mapa_aktualna": "In Demand",
+      "koniec_aktualnego_slotu": "2027-01-03T08:00:00Z"
     },
     {
       "tryb": "soloShowdown",
@@ -80,10 +80,10 @@
       "koniec_aktualnego_slotu": "2027-01-03T04:00:00Z"
     },
     {
-      "tryb": "hotZone",
-      "mapa_poprzednia": "Open Business",
-      "mapa_aktualna": "Dueling Beetles",
-      "koniec_aktualnego_slotu": "2027-01-02T08:00:00Z"
+      "tryb": "soloShowdown",
+      "mapa_poprzednia": "Dueling Beetles",
+      "mapa_aktualna": "Flying Fantasies",
+      "koniec_aktualnego_slotu": "2027-01-02T10:00:00Z"
     }
   ]
 }
